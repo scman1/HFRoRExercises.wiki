@@ -1,7 +1,4 @@
-Welcome to the HFRoRExercises wiki!
-The notes start after installing Rails in your system.
-
-# Chapter one
+# Create a new application
 In chapter one the commands for creating the new application are:
 
 create the application
