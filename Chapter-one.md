@@ -1,7 +1,6 @@
 # Create a new application
-In chapter one the commands for creating the new application are:
+In chapter one the commands for creating and starting a web application are:
 
-create the application
 
 ```
 C:\Sites> rails new tickets
