@@ -20,5 +20,6 @@ The next commands are used to create the tickets class and the corresponding dat
 
 ```
 C:\Sites\tickets>rails g scaffold ticket name:string seat_id_seq:string address:text price_paid:decimal email_address:string
+
 C:\Sites\tickets>rake db:migrate
 ```
