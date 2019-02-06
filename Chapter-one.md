@@ -16,3 +16,8 @@ The result should look something like:
 
 Notice that the command window shows the calls to the server:
 
+The next commands are used to create the tickets class and the corresponding database table to hold the data
+
+```
+C:\Sites\tickets>rails g scaffold ticket name:string seat_id_seq:string address:text price_paid:decimal email_address:string
+```
