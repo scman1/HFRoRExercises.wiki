@@ -7,4 +7,4 @@ All the generation commands are different.
 
 The text assumes Rails is already installed in your system.
 
-[[Link Text|nameofwikipage]] getting started
+[[Chapter one|Chapter-one]] getting started
